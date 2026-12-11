@@ -1,0 +1,19 @@
+- Jane's USer ID is in the Operations OU
+- I found out that Jane is in the Operations OU, but realized she should be in the HR OU. Because she is an HR Payroll specialist
+- Jane Cooper is currently a member of: Operations-users. She should be a member of: HR - users.
+- The isse occurred because Jane's account was placed in the Operations OU and asigned to the Operations-Users group instead of the HR OU and HR-Users group. As a result the correct HR policies and access permissions were not applied.
+
+
+
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+
+Issue reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates.
+
+Root cause: Jane's account was placed int he Operations OU instead of the HR OU, and she was assigned to Operations-Users instead of HR-Users. As a result, the correct HR policies, shared-resource permissions and mapped drives we not applied.
+Fix applied: Moved Jane's account to HR OU and changed her group membership from Operations-Users to HR-Users so the correct HR policies and access permissions would apply.
+
+Verification: Confirmed Jane can access the HR shared resources and that the correct desktop policies and mapped drives are appliedafter signing in again
+
+Date resolved: December 10, 2026
+Resolved by: Tiffany L. Williams
