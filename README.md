@@ -1,5 +1,5 @@
 Problem Overview
-Northstar Medical Group needed a better way to organize and manage employee accounts. In this project scenario, the previous setup was disorganized, and too much of the account management depended on manual processes. That made it harder to keep access consistent and created a risk of employees having the wrong access. I wanted to build a clear structure that would make managing users and their access easier.
+Northstar Medical Group needed a better way to organize and manage employee accounts. In this project scenario, the previous setup was disorganized, and too much account management relied on manual processes. That made it harder to keep access consistent and created a risk of employees having the wrong access. I wanted to build a clear structure to make managing users and access easier.
 
 Solution Overview
 I built the NMG.com domain and organized it around the Finance, HR, IT, and Operations departments. I created an OU and security group for each department so users could be organized and assigned access based on their roles. I also created user accounts and added them to the appropriate groups. This gives the organization a more consistent way to manage access as employees join, change roles, or leave. I documented the resolution for incident NMG-0047 as part of the project.
@@ -9,7 +9,6 @@ Video Walkthrough
 
 Tools Used
 - Windows Server
-- 
 - Active Directory Domain Services
 - VirtualBox
 - UTM
