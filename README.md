@@ -15,7 +15,7 @@ Tools Used
 - UTM
 - Role-Based Access Control (RBAC)
 - GitHub
-- 
+  
 Project Timeline
 - Day 1: Created the NMG.com domain and set up the domain controller.
 - Day 2: Created the Finance, HR, IT, and Operations OUs and security groups.
