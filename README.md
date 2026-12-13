@@ -5,7 +5,7 @@ Solution Overview
 I built the NMG.com domain and organized it around the Finance, HR, IT, and Operations departments. I created an OU and security group for each department so users could be organized and assigned access based on their roles. I also created user accounts and added them to the appropriate groups. This gives the organization a more consistent way to manage access as employees join, change roles, or leave. I documented the resolution for incident NMG-0047 as part of the project.
 
 Video Walkthrough
-[Add your video walkthrough link here]
+[Watch the video walkthrough](https://www.loom.com/share/f88476f0663f4f0fbf52f321c09e73cc)
 
 Tools Used
 - Windows Server
